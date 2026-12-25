@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Thinksurance is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Thinksurance GmbH (Frankfurt am Main) runs a digital platform for commercial and industrial insurance (Gewerbe- und Industrieversicherungen) that connects brokers, exclusive agents, banks and savings banks, pools and insurers/MGAs. Its products include the Advisory Suite for end-to-end broker advisory and policy servicing, Consult Direct for embedding digital advisory journeys in a partner's own environment (its site notes an API lets partners build their own frontend), and the Data Suite for making commercial-insurance data usable. It also operates a US site at thinksurance.us.
+
+**Areas:** Company · Insurance · Insurtech · Commercial Insurance · Industrial Insurance · Insurance Brokers · Germany
+
+## Thinksurance on APIs.io
+
+Everything profiled for Thinksurance is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thinksurance/](https://apis.io/providers/thinksurance/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Thinksurance Forward API V1.1](https://apis.io/apis/thinksurance/forward-api/) — Forward (IPN) API for connecting a partner CRM or agency management system (MVP) to Thinksurance - accounts, brokers, agency numbers, general lists…
+- [Thinksurance Notification API](https://apis.io/apis/thinksurance/thinksurance-notification-api/) — The Notification API from Thinksurance, for notification.
+- [Thinksurance Open VIVA API](https://apis.io/apis/thinksurance/thinksurance-openviva-api/) — The OpenVIVA API from Thinksurance, for openviva.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Thinksurance Agentic Access](https://apis.io/agentic-access/thinksurance/thinksurance-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [dto.ContractResponseDTO](https://apis.io/schemas/thinksurance/thinksurance-dto-contract-response-dto/)
+- [dto.CustomerResponseDTO](https://apis.io/schemas/thinksurance/thinksurance-dto-customer-response-dto/)
+- [dto.InquiryResponseDTO](https://apis.io/schemas/thinksurance/thinksurance-dto-inquiry-response-dto/)
+- [dto.OfferResponseDTO](https://apis.io/schemas/thinksurance/thinksurance-dto-offer-response-dto/)
+- [dto.QuestionnaireResponseDTO](https://apis.io/schemas/thinksurance/thinksurance-dto-questionnaire-response-dto/)
+- [dto.TenderResponseDTO](https://apis.io/schemas/thinksurance/thinksurance-dto-tender-response-dto/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Thinksurance Context](https://apis.io/jsonld/thinksurance/thinksurance-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Thinksurance Notification Overlay](https://apis.io/overlays/thinksurance/thinksurance-notification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Thinksurance API Rules](https://apis.io/rules/thinksurance/thinksurance-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Thinksurance Authentication](https://apis.io/security/thinksurance/thinksurance-authentication/)
+- [Thinksurance Domain Security](https://apis.io/security/thinksurance/thinksurance-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Thinksurance Plans Pricing](https://apis.io/plans/thinksurance/thinksurance-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Thinksurance Rate Limits](https://apis.io/rate-limits/thinksurance/thinksurance-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://thinksurance.de/)
+- [Documentation](https://thinksurance.atlassian.net/wiki/spaces/TSWIKI/pages/3156541731/Thinksurance+Public+API)
+- [Pricing](https://thinksurance.de/preise/)
+- [Sign up](https://thinksurance.de/demo-vereinbaren/)
+- [Support](https://thinksurance.de/kontakt/)
+- [Blog](https://thinksurance.de/blog/)
+- [Privacy policy](https://thinksurance.de/datenschutzerklaerung/)
+
+## API Evangelist rating
+
+**Kin Score 51.8** — developing · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.8 |
+| Contract quality | 59.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 50.6 |
+
+**Agent readiness 46.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | served (partial credit) |
+
+**Regulatory alignment 18.4** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thinksurance/](https://apis.io/providers/thinksurance/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Thinksurance: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/thinksurance/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
